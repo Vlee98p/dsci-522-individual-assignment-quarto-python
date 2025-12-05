@@ -5,9 +5,14 @@ editor: source
 execute:
   echo: false
 format: 
-  html:
+  html: 
     toc: true
     toc-location: left
+  pdf:
+    toc: true
+    number-sections: true
+    colorlinks: true
+format-links: false
 bibliography: references.bib
 ---
 
